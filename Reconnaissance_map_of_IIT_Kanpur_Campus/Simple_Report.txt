@@ -1,0 +1,13 @@
+Abstract
+
+The final day of our survey camp presented us with an exciting challenge: creating a reconnaissance map of the entire IIT Kanpur campus within a span of six hours. Armed with two handheld Trimble GNSS devices (TDC 600), which were compact and rugged like modern smartphones, we utilized their Android-based system to efficiently record data. Setting the coordinate system to WGS 84 with UTM 44N projection, we started by creating a new job called SCG2 and defined three essential features: points, lines, and polygons.
+
+To streamline the task, we divided our team into two subgroups. One group focused on recording the campus roads and key point features like entrance gates, while the other captured polygon data for significant buildings and landmarks, along with point features like shops and parking areas. The GNSS devices displayed vital information such as satellite count (20-22), PDOP (0.9-1.3), HRMS (1-3 m), and VRMS (1-5 m), ensuring we maintained data accuracy throughout the process.
+
+Our approach involved cycling along all campus roads to record line data, standing near point features for location accuracy, and walking around building edges in closed loops to create precise polygons. 
+
+Group 1 focused on mapping roads using the line feature. They activated the "road recording" mode and cycled along the campus boundary and internal roads to capture the data. They also recorded key point features such as department entrances and gates.
+
+Group 2 concentrated on mapping buildings and landmarks using the polygon feature. They walked around the edges of each structure in a closed-loop manner to create polygons. Additionally, they used the point feature to record nearby locations like shops, parking zones, and other significant spots.
+
+For all point features, we averaged coordinates for 10 seconds to ensure accuracy and took photos for reference. The data collection concluded with exporting the information to Google Drive, setting the stage for integrating and refining the campus map in QGIS later. This hands-on task was a perfect conclusion to our survey camp, testing both our technical skills and teamwork.
