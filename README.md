@@ -13,7 +13,7 @@
 
 ## 📍 Overview
 
-This project presents a **reconnaissance feature map** of the IIT Kanpur campus, created during a one-day survey camp. Using two handheld **Trimble TDC 600** GNSS devices, the team collected geospatial data for roads, buildings, gates, landmarks, temples, banks, and health facilities — all within a **6-hour field survey window**. The collected data was subsequently processed and visualized in **QGIS**.
+This project presents a **reconnaissance feature map** of the IIT Kanpur campus, created during a seven-day survey camp. Using two handheld **Trimble TDC 600** GNSS devices, the team collected geospatial data for roads, buildings, gates, landmarks, temples, banks, and health facilities — all within a **6-hour field survey window**. The collected data was subsequently processed and visualized in **QGIS**.
 
 The final map covers the entire IIT Kanpur campus at a **1:15,000 scale**, georeferenced to the **WGS 84 / UTM Zone 44N** coordinate system.
 
