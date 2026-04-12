@@ -32,7 +32,7 @@ The final map covers the entire IIT Kanpur campus at a **1:15,000 scale**, geore
 
 ## 🗺️ Map Preview
 
-![Feature Map of IIT Kanpur](iitk_map_corrected.png)
+![Feature Map of IIT Kanpur](Reconnaissance_map_of_IIT_Kanpur_Campus/iitk_map_corrected.png)
 
 > *Feature Map of IIT Kanpur campus — Scale 1:15000, WGS 84 / UTM Zone 44N*
 
